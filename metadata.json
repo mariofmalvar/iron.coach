@@ -1,0 +1,5 @@
+{
+  "name": "IronCoach: Entrenador de Hierro",
+  "description": "Una aplicación de entrenamiento personal con sistema de gamificación, rachas y generación de rutinas personalizadas impulsada por IA.",
+  "requestFramePermissions": []
+}
